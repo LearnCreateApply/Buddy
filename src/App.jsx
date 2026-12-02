@@ -239,10 +239,6 @@ const App = () => {
         WebkitUserSelect: 'none',
         userSelect: 'none',
         WebkitTouchCallout: 'none',
-        // Thin border is the only visible sign that recording is live.
-        boxShadow: recording ? 'inset 0 0 0 3px #ff2d2d' : 'none',
-        transition: 'box-shadow 120ms ease',
-        boxSizing: 'border-box',
       }}
     />
   );
